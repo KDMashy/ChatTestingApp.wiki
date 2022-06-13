@@ -34,4 +34,4 @@ I've built a database of the default Users, Added a Messages table, which contai
 
 | Back Home |
 | --------- |
-| [Home](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Home/_edit) |
+| [Home](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki) |
