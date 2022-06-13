@@ -2,11 +2,11 @@
 
 | Backend |
 | ------- |
-| [Auth]() |
-| [Messages]() |
+| [Auth](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Authentication) |
+| [Messages](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Messages) |
 
 | Frontend |
 | -------- |
-| [Components]() |
-| [Pages]() |
-| [Interfaces]() |
+| [Components](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Components) |
+| [Pages](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Pages) |
+| [Interfaces](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Interfaces) |
