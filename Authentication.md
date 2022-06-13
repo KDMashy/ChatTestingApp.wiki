@@ -12,4 +12,4 @@ The routes which are supposed to be for the registrated users are being guarded 
 
 | Back home |
 | --------- |
-| [Home](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki/Home/_edit) |
+| [Home](https://github.com/KDMashy/ChatTestingApp_MASHY/wiki) |
