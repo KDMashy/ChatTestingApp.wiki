@@ -28,7 +28,7 @@
 | getMessages | method | Sends request for server for all messages related to the opened chat |
 | getUnreadedOnUpdate | method | Checks if there is unreaded message from somebody |
 | getLoggedInName | method | Gets logged in user name |
-| chooseChat | Choose which user you want to chat with |
+| chooseChat | method | Choose which user you want to chat with |
 | showUsers | method | Shows users in the list |
 | updateView | method | Sets scroll to the current bottom in chat |
 | logout | method | Logs out from account |
