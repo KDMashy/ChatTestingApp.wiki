@@ -1,4 +1,4 @@
-# Responsible for eing a service for messaging
+# Responsible for being a service for messaging
 
 ***
 ## Database
