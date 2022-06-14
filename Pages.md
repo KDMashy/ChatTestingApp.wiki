@@ -35,7 +35,7 @@
 | onEnterPress | method | Sends message on pressing ENTER from textarea |
 
 ***
-Index Page
+## Index Page
 
 | Methods/Variables | Type | Purpose |
 | ----------------- | ---- | ------- |
