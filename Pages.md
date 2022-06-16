@@ -24,7 +24,7 @@
 | sendMessage | method | Sends request to server with message for database |
 | showMessage | method | Shows message boxes in the opened chat |
 | getContacts | method | Gets all users you can chat with |
-| loadMessages | method | Generic used to load all messages that is for a chat in a list for showing them |
+| loadMessages (its in UtilFunctions functional class now) | method | Generic used to load all messages that is for a chat in a list for showing them |
 | getMessages | method | Sends request for server for all messages related to the opened chat |
 | getUnreadedOnUpdate | method | Checks if there is unreaded message from somebody |
 | getLoggedInName | method | Gets logged in user name |
@@ -50,6 +50,7 @@
 | checkIfEligible | method | Regex check |
 | register | method | Its for registration of a user, takes in name, email, password from useState variables |
 | login | method | Its for logging in, takes name and password from useState variables |
+| loginMessage | string | Its for alerting user if something went wrong on login process |
 
 ***
 
