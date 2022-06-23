@@ -28,8 +28,8 @@ I've built a database of the default Users, Added a Messages table, which contai
 | getAuthUserName | Get authenticated users name to work with easier |
 | getUsersToChat | Returns a list of users |
 | sendMessage | Sending/saving message in database |
-| editMessage | Change the message of a chosen record |
-| deleteMessage | Delete a message record from db (plans for only turning it unavailable) |
+| editMessage | Changes the message of a record both on readed and unreaded messages table (messages, new_messages) |
+| deleteMessage | 'delete' a message, it makes changes a state in db, and when the message is gone to frontend now it will show its deleted, also can do the same on readed and unreaded messages |
 | seenCheck | If seen a new message send it to normal table |
 | messagesQuery | A query for getting the readed messages, its for reducing the length of code, and make it readable, that its there only once |
 | messageCache | Its for readed messages to put in cache, its for 60 seconds, mainly to save a bit of memory usage for server |
