@@ -18,7 +18,7 @@
 | token | const-any(on purpose, but gets string) | JWT token from localStorage |
 | optionsMenu | method | Changes the state of openOptions, and show/hide the menu |
 | openEditingContainer | method | Changes the state of editMessage, and show/hide the editing pane |
-| deleteOption | method | Its for deleting a message (plans to mage it just temporary, making the message unavailable) |
+| deleteOption | method | Its for deleting a message, if ones deleted then the front shows a deleted message text |
 | editMessageOption | method | It does send the edited message to backend |
 | editedMessage | method | Shows if a message we want to show was edited or not |
 | onEnterPress | method | Sends the edited message from textarea on pressing ENTER |
