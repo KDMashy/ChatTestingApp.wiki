@@ -15,6 +15,8 @@ I've built a database of the default Users, Added a Messages table, which contai
 | GET | name | Gives back your own name which is authenticated |
 | POST | messages | Gives back all the messages for the specificated sender-receiver |
 | POST | send | Send message to db |
+| POST | delete | Delete readed message from db (plans for changing only turning the specific message off, and will stay there, but wont be visible, also to 'delete' like this unreaded messages) |
+| PUT | edit | Edit readed message (plans for changing it to be able to change unreaded messages) |
 
 ***
 ## Controller
@@ -26,7 +28,11 @@ I've built a database of the default Users, Added a Messages table, which contai
 | getAuthUserName | Get authenticated users name to work with easier |
 | getUsersToChat | Returns a list of users |
 | sendMessage | Sending/saving message in database |
+| editMessage | Change the message of a chosen record |
+| deleteMessage | Delete a message record from db (plans for only turning it unavailable) |
 | seenCheck | If seen a new message send it to normal table |
+| messagesQuery | A query for getting the readed messages, its for reducing the length of code, and make it readable, that its there only once |
+| messageCache | Its for readed messages to put in cache, its for 60 seconds, mainly to save a bit of memory usage for server |
 | getMessages | Returns all messages for the chat we wanted |
 | getUnreadedShow | Returns users who sent us messages we didnt read yet |
 
